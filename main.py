@@ -17,7 +17,8 @@ USDT_ADDRESS = "TAHsA7jRc7NvN3Bx5zUYAwDDMW88888888"
 
 # 订单通知群 Chat ID（负数，如 -1001234567890）
 # 获取方法：把机器人拉进群，在群里发 /chatid
-NOTIFY_CHAT_ID = os.getenv("NOTIFY_CHAT_ID", "")
+NOTIFY_CHAT_ID = "-5511284891"  # 发单群
+
 
 PAYMENT_TIP = (
     "💵 推荐使用 USDT 结账（当天汇率）\n\n"
